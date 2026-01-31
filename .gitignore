@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+
+# Build outputs
+dist
+dist-ssr
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
