@@ -1,0 +1,50 @@
+.seat-section {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.2);
+  border: 2px solid #93c5fd;
+}
+
+.seat-section h2 {
+  color: #1e3a8a;
+  margin-top: 0;
+  border-bottom: 2px solid #3b82f6;
+  padding-bottom: 0.5rem;
+}
+
+.seat-section p {
+  color: #1e40af;
+  margin: 1rem 0;
+  font-size: 1.1rem;
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.seat {
+  padding: 1rem;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 500;
+  transition: transform 0.2s;
+}
+
+.seat.available {
+  background: #dbeafe;
+  color: #1e40af;
+  border: 2px solid #3b82f6;
+}
+
+.seat.occupied {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 2px solid #ef4444;
+}
+
+.seat:hover {
+  transform: translateY(-2px);
+}

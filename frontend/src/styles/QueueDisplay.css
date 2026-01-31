@@ -1,0 +1,81 @@
+.queue-section {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.2);
+  border: 2px solid #93c5fd;
+}
+
+.queue-section h2 {
+  color: #1e3a8a;
+  margin-top: 0;
+  border-bottom: 2px solid #3b82f6;
+  padding-bottom: 0.5rem;
+}
+
+.queue-count {
+  font-size: 1.1rem;
+  color: #1e40af;
+  margin-bottom: 1rem;
+}
+
+.queue-list {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+  border: 1px solid #93c5fd;
+  border-radius: 6px;
+  background: #eff6ff;
+}
+
+.queue-item {
+  display: flex;
+  padding: 1rem;
+  border-bottom: 1px solid #bfdbfe;
+  align-items: center;
+}
+
+.queue-item:last-child {
+  border-bottom: none;
+}
+
+.position {
+  background: #3b82f6;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-right: 1rem;
+  min-width: 40px;
+  text-align: center;
+}
+
+.user-id {
+  color: #1e40af;
+  font-family: monospace;
+}
+
+.next-users {
+  background: #dbeafe;
+  padding: 1rem;
+  border-radius: 6px;
+  border-left: 4px solid #3b82f6;
+}
+
+.next-users h3 {
+  margin: 0 0 1rem 0;
+  color: #1e3a8a;
+}
+
+.called-user {
+  background: #eff6ff;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
+  color: #1e40af;
+  font-family: monospace;
+}
+
+.called-user:last-child {
+  margin-bottom: 0;
+}
